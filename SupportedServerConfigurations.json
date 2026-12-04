@@ -70,7 +70,7 @@
     "UoServerPort":"2593",
     "FileDownloadServerUrl":"mobile.uoalive.com/uoalive_mobile.zip",
     "FileDownloadServerPort":"80",
-    "ClientVersion":"7.0.117.0",
+    "ClientVersion":"7.0.118.46",
     "UseEncryption":false,
     "ClientPathForUnityEditor":"",
     "AllFilesDownloaded":false,
