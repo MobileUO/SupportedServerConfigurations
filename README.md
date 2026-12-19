@@ -7,19 +7,7 @@ This repository is used to host the JSON list of supported shards for MobileUO
 To get your shard added to the list of supported shards for MobileUO, create a new PR to this repo by modifying the `SupportedServerConfigurations.json` with the following information:
 
 ```
-{
-    "Name":"Renaissance",
-    "UoServerUrl":"login.uorenaissance.com",
-    "UoServerPort":"2593",
-    "FileDownloadServerUrl":"uorenaissance.com",
-    "FileDownloadServerPort":"80",
-    "ClientVersion":"5.0.8.3",
-    "UseEncryption":false,
-    "ClientPathForUnityEditor":"",
-    "AllFilesDownloaded":false,
-    "PreferExternalStorage":false,
-    "SupportedServer":true
-},
+{     "Name":"DefianceUOR",     "UoServerUrl":"Login.defianceuor.com",     "UoServerPort":"2593",     "FileDownloadServerUrl":"www.defianceuor.com",     "FileDownloadServerPort":"443",    "ClientVersion":"6.0.1.10",     "UseEncryption":false,     "ClientPathForUnityEditor":"",    "AllFilesDownloaded":false,     "PreferExternalStorage":false,"SupportedServer":true }
 ```
 
 Please keep the list sorted alphabetically by Name.
